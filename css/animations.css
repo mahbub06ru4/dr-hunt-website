@@ -1,0 +1,46 @@
+/* All motion sits inside "no-preference", so reduced-motion visitors get a still page. */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+
+  .site-header { transition: box-shadow .25s; }
+  .btn { transition: background-color .2s, border-color .2s, transform .2s, box-shadow .2s; }
+  .btn:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(36, 107, 206, .22); }
+  .btn:active:not(:disabled) { transform: translateY(0); box-shadow: none; }
+  .btn .icon { transition: transform .2s; }
+  .btn:hover .icon { transform: translateX(3px); }
+  .card-hover { transition: transform .3s, box-shadow .3s, border-color .3s, opacity .6s; }
+  .card-hover:hover { transform: translateY(-5px); box-shadow: var(--shadow-lift); border-color: #c9d5e6; }
+  .choice span, .slot span, .cal-day { transition: background-color .15s, border-color .15s; }
+
+  .hero-copy > * { animation: rise .8s both ease-out; }
+  .hero-copy > :nth-child(2) { animation-delay: .08s; }
+  .hero-copy > :nth-child(3) { animation-delay: .16s; }
+  .hero-copy > :nth-child(4) { animation-delay: .24s; }
+  .portrait { animation: rise 1s .15s both ease-out; }
+  .portrait img { animation: float 9s 1.2s ease-in-out infinite; }
+  .portrait-ring { animation: breathe 7s ease-in-out infinite; }
+
+  .js [data-reveal] { opacity: 0; translate: 0 22px; transition: opacity .6s ease-out, translate .6s ease-out, transform .3s, box-shadow .3s; }
+  .js [data-reveal].visible { opacity: 1; translate: 0 0; }
+
+  fieldset.step:not([hidden]), .confirmation:not([hidden]) { animation: step-in .35s ease-out; }
+  .success-mark { animation: pop .5s ease-out both; }
+  .success-mark .icon { stroke-dasharray: 30; animation: draw .6s .3s ease-out both; }
+  .dialog[open] { animation: step-in .25s ease-out; }
+}
+
+.site-header.scrolled { box-shadow: 0 8px 24px rgba(16, 36, 58, .09); }
+
+.loading, .btn.is-loading { display: flex; align-items: center; justify-content: center; gap: 10px; }
+.loading::before, .btn.is-loading::before { content: ""; width: 16px; height: 16px; border-radius: 50%; border: 2px solid currentColor; border-right-color: transparent; }
+@media (prefers-reduced-motion: no-preference) {
+  .loading::before, .btn.is-loading::before { animation: spin .8s linear infinite; }
+}
+
+@keyframes rise { from { opacity: 0; transform: translateY(20px); } }
+@keyframes step-in { from { opacity: 0; transform: translateX(14px); } }
+@keyframes float { 50% { transform: translateY(-8px); } }
+@keyframes breathe { 50% { transform: scale(1.015); opacity: .4; } }
+@keyframes pop { from { transform: scale(.5); opacity: 0; } 70% { transform: scale(1.08); } }
+@keyframes draw { from { stroke-dashoffset: 30; } }
+@keyframes spin { to { transform: rotate(360deg); } }
