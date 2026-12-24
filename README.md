@@ -1,6 +1,8 @@
-# Dr. Steven R. Hunt website (unofficial draft)
+# Dr. Steven R. Hunt website
 
-**This is not Dr. Hunt's official website.** It is a draft awaiting Dr. Hunt's review. Do not host it as a live site until Dr. Hunt has approved the content. Official profile and appointments: see the link below.
+Personal website published with Dr. Hunt's approval (confirmed by the repository owner). It is not an official WashU Medicine website.
+
+**Live page:** https://mahbub06ru4.github.io/dr-hunt-website/
 
 Facts come from the [official WashU Medicine profile](https://surgery.wustl.edu/people/steven-hunt-md/) as of 2026-12-24. The grouping of conditions is our own. Appointments are by phone; the site takes no bookings. The chat is a placeholder.
 
